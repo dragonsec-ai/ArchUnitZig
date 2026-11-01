@@ -74,6 +74,10 @@ test "production files have no cycles" {
 Run it with `zig build test`. This exact setup is also the repository's offline README-consumer
 fixture, so the dependency wiring and first test compile on every ArchUnitZig test run.
 
+## 🎬 Demo
+
+https://github.com/user-attachments/assets/08ac8243-10ce-4c5c-b636-be443296c201
+
 ## Fluent grammar and ownership
 
 Read a chain left to right: source → scope → mood → predicate → optional dependency object →
