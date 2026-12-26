@@ -1,6 +1,10 @@
 # ArchUnitZig - Architecture Testing
 
 <div align="center" name="top">
+  <img align="center" src="assets/logo-rounded.png" width="150" height="150" alt="ArchUnitZig Logo">
+
+<!-- spacer -->
+<p></p>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Build & tests](https://img.shields.io/github/actions/workflow/status/dragonsec-ai/ArchUnitZig/ci.yml?branch=main&label=build%20%26%20tests)](https://github.com/dragonsec-ai/ArchUnitZig/actions/workflows/ci.yml) [![GitHub release](https://img.shields.io/github/v/release/dragonsec-ai/ArchUnitZig?include_prereleases)](https://github.com/dragonsec-ai/ArchUnitZig/releases)
 
