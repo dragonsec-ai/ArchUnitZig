@@ -123,7 +123,7 @@ jobs:
 
   deploy:
     name: Deploy GitHub Pages
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'LukasNiessen/ArchUnitZig'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'dragonsec-ai/ArchUnitZig'
     needs:
       - compatibility
       - quality
