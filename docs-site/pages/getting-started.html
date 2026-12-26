@@ -3,12 +3,12 @@
 
 <div class="callout">
   <strong>Release status</strong>
-  ArchUnitZig targets Zig 0.16.0 and is currently pre-release. Pin a reviewed commit when reproducibility matters.
+  ArchUnitZig 1.0.0 is a stable release for Zig 0.16.0. Pin the release archive and its package hash.
 </div>
 
 <h2 id="install">Install from the package manager</h2>
-<p>Add the package with a stable dependency name. During pre-release development, replace <code>main</code> with a reviewed commit hash in durable projects.</p>
-<pre><code class="language-console">zig fetch --save=archunit git+https://github.com/dragonsec-ai/ArchUnitZig.git#main</code></pre>
+<p>Add the immutable release archive under a stable dependency name. Zig records the archive URL and its package hash in <code>build.zig.zon</code>.</p>
+<pre><code class="language-console">zig fetch --save-exact=archunit https://github.com/dragonsec-ai/ArchUnitZig/archive/refs/tags/v1.0.0.tar.gz</code></pre>
 <p>Expose ArchUnitZig only to the test module that owns your architecture policy. This is the repository's compiled standalone-consumer fixture—not an abbreviated approximation.</p>
 {{source:test/fixtures/readme-consumer/build.zig}}
 

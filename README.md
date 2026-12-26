@@ -6,7 +6,7 @@
 <!-- spacer -->
 <p></p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Build & tests](https://img.shields.io/github/actions/workflow/status/dragonsec-ai/ArchUnitZig/ci.yml?branch=main&label=build%20%26%20tests)](https://github.com/dragonsec-ai/ArchUnitZig/actions/workflows/ci.yml) [![GitHub release](https://img.shields.io/github/v/release/dragonsec-ai/ArchUnitZig?include_prereleases)](https://github.com/dragonsec-ai/ArchUnitZig/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Build & tests](https://img.shields.io/github/actions/workflow/status/dragonsec-ai/ArchUnitZig/ci.yml?branch=main&label=build%20%26%20tests)](https://github.com/dragonsec-ai/ArchUnitZig/actions/workflows/ci.yml) [![GitHub release](https://img.shields.io/github/v/release/dragonsec-ai/ArchUnitZig)](https://github.com/dragonsec-ai/ArchUnitZig/releases)
 
 </div>
 
@@ -18,7 +18,7 @@ fluent chain performs no I/O; checking it returns structured violations or integ
 test runner. Your `build.zig` is never executed: dependencies come from literal `@import`,
 `@embedFile` and `@cInclude` calls, parsed with Zig's AST.
 
-The `v0.0.2` preview targets exactly Zig 0.16.0. Its public surface ships file rules,
+The stable `v1.0.0` release targets exactly Zig 0.16.0. Its public surface ships file rules,
 named layers, slices and PlantUML diagrams, Zig-native metrics, graph reports, native test helpers,
 explicit per-check logging, and low-level extraction/projection data.
 
@@ -30,13 +30,13 @@ _Inspired by the amazing ArchUnit library but we are not affiliated with ArchUni
 
 ### Installation
 
-Use the immutable `v0.0.2` archive rather than a mutable branch. The canonical Zig package hash,
+Use the immutable `v1.0.0` archive rather than a mutable branch. The canonical Zig package hash,
 copy-paste `build.zig.zon` dependency, release limitations, and rollback procedure are recorded in
-the [version-specific release record](release/v0.0.2.md).
+the [version-specific release record](release/v1.0.0.md).
 
 <!-- readme-test:install -->
 ```console
-zig fetch --save-exact=archunit https://github.com/LukasNiessen/ArchUnitZig/archive/refs/tags/v0.0.2.tar.gz
+zig fetch --save-exact=archunit https://github.com/dragonsec-ai/ArchUnitZig/archive/refs/tags/v1.0.0.tar.gz
 ```
 
 The explicit `archunit` name in `--save-exact=archunit` is the key used by `b.dependency` below.
@@ -575,7 +575,7 @@ has no cycles.
 | Area | Current contract |
 | --- | --- |
 | Zig version | Exactly Zig 0.16.x APIs are targeted; other Zig versions are not supported until explicitly tested. |
-| Releases | `v0.0.2` is an immutable preview, not a stable compatibility promise; pin its archive URL and package hash. |
+| Releases | Tags are immutable and follow semantic versioning: a breaking public API change needs a new major version. Pin the archive URL and package hash of the version you use. |
 | Build discovery | ArchUnitZig does not execute or claim to understand arbitrary `build.zig`; named modules need explicit compilation-unit mappings. |
 | Dynamic dependencies | Only literal `@import`, `@embedFile`, and `@cInclude` operands are dependency facts. Non-literal operands are parser diagnostics, not guessed names. |
 | Package internals | Package-origin modules remain external. ArchUnitZig does not recursively analyze fetched dependency source as part of the current project. |
@@ -590,7 +590,7 @@ has no cycles.
 We highly appreciate contributions. [Contributing](CONTRIBUTING.md) describes the contribution and
 quality workflow: one issue, one conventionally named branch, and one pull request at a time. The
 issue tracker is the backlog; the [ordered roadmap](docs/roadmap.md) records the delivery order up
-to the first preview.
+to the first release.
 
 For repository development, run `zig fmt --check build.zig build.zig.zon src` and `zig build test`.
 The test build compiles the standalone README consumer and every fenced example without requiring
