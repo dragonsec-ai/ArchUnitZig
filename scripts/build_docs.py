@@ -111,8 +111,8 @@ def render_page(root: Path, config: dict, page: dict, next_page: dict | None) ->
       </a>
       <nav class="header-links" aria-label="Project links">
         <a href="{prefix}api/">API</a>
-        <a href="https://github.com/LukasNiessen/ArchUnitZig">GitHub</a>
-        <a href="https://github.com/LukasNiessen/ArchUnitZig/issues">Issues</a>
+        <a href="https://github.com/dragonsec-ai/ArchUnitZig">GitHub</a>
+        <a href="https://github.com/dragonsec-ai/ArchUnitZig/issues">Issues</a>
       </nav>
     </div>
   </header>

@@ -23,7 +23,7 @@ job on `main` pushes, pull requests, and manual runs. That job needs no Pages co
 secrets, so it remains usable in forks. The same artifact must pass the Debug compatibility matrix
 on Linux, Windows, and macOS before deployment.
 
-Deployment runs only for a push to `main` in `LukasNiessen/ArchUnitZig`. The deploy job downloads the
+Deployment runs only for a push to `main` in `dragonsec-ai/ArchUnitZig`. The deploy job downloads the
 already-validated ordinary artifact, configures Pages, packages the Pages artifact, and deploys it
 with job-scoped `pages: write` and `id-token: write` permissions. On its first canonical run,
 `actions/configure-pages` enables the repository's **GitHub Actions** Pages source; forks and pull
