@@ -15,7 +15,7 @@ class ReleaseContractTests(unittest.TestCase):
         self.assertEqual("0.16.0", metadata.zig_version)
         self.assertTrue(metadata.archive_url.endswith("/v1.0.0.tar.gz"))
         self.assertEqual(
-            "archunit-1.0.0-7Czg3MmlGQB7IIhjw5c7acvlQRrKgO1kI8vhzEZURliB",
+            "archunit-1.0.0-7Czg3OOlGQDupyvQq8_jfKAtvVsZpkkc2sdi05d-hJNH",
             metadata.package_hash,
         )
 
