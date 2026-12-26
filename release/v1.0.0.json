@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "package_name": "archunit",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "zig_version": "0.16.0",
+  "license": "MIT",
+  "archive_url": "https://github.com/dragonsec-ai/ArchUnitZig/archive/refs/tags/v1.0.0.tar.gz",
+  "package_hash": "archunit-1.0.0-7Czg3MmlGQB7IIhjw5c7acvlQRrKgO1kI8vhzEZURliB",
+  "release_notes": "release/v1.0.0.md"
+}
