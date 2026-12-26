@@ -79,7 +79,7 @@ hash/lock inputs.
 
 Version tags are annotated and never moved or reused. A `v*.*.*` tag runs the complete matrix again,
 then a fresh external project fetches the public archive and verified Zig content hash before the
-workflow publishes a GitHub prerelease. Workflow permissions default to `contents: read`; only the
+workflow publishes a GitHub release. Workflow permissions default to `contents: read`; only the
 final publish job receives `contents: write`. Enable GitHub immutable releases before pushing a tag.
 If a release is defective, fix forward with a new version and let consumers restore a previously
 reviewed URL/hash pair; never rewrite published evidence.

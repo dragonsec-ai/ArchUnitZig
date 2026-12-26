@@ -1,7 +1,18 @@
 # Changelog
 
-All notable changes to ArchUnitZig are recorded here. Versions follow semantic versioning, while
-the `0.x` series remains explicitly pre-stable.
+All notable changes to ArchUnitZig are recorded here. Versions follow semantic versioning; 1.0.0 is
+the first stable release.
+
+## [1.0.0] - 2026-12-26
+
+First stable release for Zig 0.16.0.
+
+- The public API now follows semantic versioning: a breaking change needs a new major version.
+- The library code is the same as 0.0.2; existing 0.0.2 users upgrade by switching the archive URL
+  and package hash.
+- Release archives, install instructions and the documentation site now live under
+  `dragonsec-ai/ArchUnitZig`.
+- Continue to support exactly Zig 0.16.0.
 
 ## [0.0.2] - 2026-09-30
 
@@ -33,6 +44,8 @@ First honest preview release for Zig 0.16.0.
 - License: MIT; the regex dependency retains its separately documented Apache-2.0/BSD notices.
 - Public APIs are preview quality and may change before a stable release.
 
-[0.0.1]: https://github.com/LukasNiessen/ArchUnitZig/releases/tag/v0.0.1
+[0.0.1]: https://github.com/dragonsec-ai/ArchUnitZig/releases/tag/v0.0.1
 
-[0.0.2]: https://github.com/LukasNiessen/ArchUnitZig/releases/tag/v0.0.2
+[0.0.2]: https://github.com/dragonsec-ai/ArchUnitZig/releases/tag/v0.0.2
+
+[1.0.0]: https://github.com/dragonsec-ai/ArchUnitZig/releases/tag/v1.0.0

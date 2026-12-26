@@ -14,8 +14,8 @@ import tempfile
 
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_METADATA = ROOT / "release" / "v0.0.2.json"
-REPOSITORY = "LukasNiessen/ArchUnitZig"
+DEFAULT_METADATA = ROOT / "release" / "v1.0.0.json"
+REPOSITORY = "dragonsec-ai/ArchUnitZig"
 
 
 @dataclass(frozen=True)
@@ -63,9 +63,9 @@ def validate(root: Path, metadata_path: Path, expected_tag: str | None = None) -
     if re.fullmatch(hash_pattern, metadata.package_hash) is None:
         errors.append("package_hash is not a canonical Zig package hash for this name/version")
     if metadata.zig_version != "0.16.0":
-        errors.append("v0.0.2 supports exactly Zig 0.16.0")
+        errors.append("releases support exactly Zig 0.16.0")
     if metadata.license != "MIT":
-        errors.append("v0.0.2 package license must be MIT")
+        errors.append("the package license must be MIT")
 
     zon = (root / "build.zig.zon").read_text(encoding="utf-8")
     for value in (

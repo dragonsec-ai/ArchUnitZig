@@ -55,7 +55,7 @@ test "every README fence is synchronized with exercised documentation" {
     }
 
     try std.testing.expectEqualStrings(
-        "zig fetch --save-exact=archunit https://github.com/LukasNiessen/ArchUnitZig/archive/refs/tags/v0.0.2.tar.gz",
+        "zig fetch --save-exact=archunit https://github.com/dragonsec-ai/ArchUnitZig/archive/refs/tags/v1.0.0.tar.gz",
         try fencedBlock(allocator, readme, "install"),
     );
     var failure = try testing_example.renderedFailure();
