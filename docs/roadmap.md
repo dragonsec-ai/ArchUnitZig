@@ -7,16 +7,16 @@ one pull request, one merge, then a clean `main` before the next issue.
 
 Foundation and Zig-specific risk first:
 
-- [#1](https://github.com/LukasNiessen/ArchUnitZig/issues/1) project skeleton and decisions
-- [#2–#7](https://github.com/LukasNiessen/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.1%20%E2%80%94%20kernel%20and%20extraction%22%20label%3A%22phase%3A%20foundation%22) graph, patterns, violations, checks, and errors
-- [#8–#15](https://github.com/LukasNiessen/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.1%20%E2%80%94%20kernel%20and%20extraction%22%20label%3A%22phase%3A%20extraction%22) project discovery, syntax, resolution, classification, normalisation, cache, and ignores
-- [#16–#18](https://github.com/LukasNiessen/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.1%20%E2%80%94%20kernel%20and%20extraction%22%20label%3A%22phase%3A%20projection%22) shared projections and cycle algorithms
+- [#1](https://github.com/dragonsec-ai/ArchUnitZig/issues/1) project skeleton and decisions
+- [#2–#7](https://github.com/dragonsec-ai/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.1%20%E2%80%94%20kernel%20and%20extraction%22%20label%3A%22phase%3A%20foundation%22) graph, patterns, violations, checks, and errors
+- [#8–#15](https://github.com/dragonsec-ai/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.1%20%E2%80%94%20kernel%20and%20extraction%22%20label%3A%22phase%3A%20extraction%22) project discovery, syntax, resolution, classification, normalisation, cache, and ignores
+- [#16–#18](https://github.com/dragonsec-ai/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.1%20%E2%80%94%20kernel%20and%20extraction%22%20label%3A%22phase%3A%20projection%22) shared projections and cycle algorithms
 
 Exit criterion: deterministic, leak-free dependency graphs for realistic Zig 0.16 fixture projects.
 
 ## v0.2 — architecture rules
 
-- [#19–#26](https://github.com/LukasNiessen/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.2%20%E2%80%94%20architecture%20rules%22) fluent file rules and empty-test protection
+- [#19–#26](https://github.com/dragonsec-ai/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.2%20%E2%80%94%20architecture%20rules%22) fluent file rules and empty-test protection
 - [#27–#28](https://github.com/LukasNiessen/ArchUnitZig/issues?q=is%3Aissue%20milestone%3A%22v0.2%20%E2%80%94%20architecture%20rules%22%20Testing) formatting and `std.testing` helpers
 - [#29](https://github.com/LukasNiessen/ArchUnitZig/issues/29) named layers
 
