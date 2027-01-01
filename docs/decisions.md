@@ -82,7 +82,7 @@ and exposes it only through an allocator-aware adapter. The engine ports Go's RE
 supports numbered and named captures, avoids exponential backtracking, cross-compiles as Zig source,
 and uses an Apache-2.0 license with a BSD-derived notice.
 
-The alternatives evaluated for [issue #4](https://github.com/LukasNiessen/ArchUnitZig/issues/4) were:
+The alternatives evaluated for [issue #4](https://github.com/dragonsec-ai/ArchUnitZig/issues/4) were:
 
 | Candidate | Result | Reason |
 | --- | --- | --- |
